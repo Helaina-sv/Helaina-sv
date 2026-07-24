@@ -1,8 +1,8 @@
 # Shashwat Vajpeyi
 
-**Head of Late Stage R&D @ Helaina | PhD, Columbia University**
+**Life sciences R&D leader building production AI systems for scientific decision-making.**
 
-I build production AI systems for scientific decision-making in biotech. My work sits at the intersection of life sciences R&D, data infrastructure, and agentic AI — building tools that put LLMs directly into the hands of scientists and manufacturing planners.
+Architecting agentic tool-use applications with Claude and MCP servers that automate manufacturing planning and fermentation analytics for a commercial biotech operation. Deep domain expertise spanning bioprocess engineering (5L to 50,000L scale), regulatory (FDA GRAS), data infrastructure (Snowflake, Benchling, AWS), and team building (hired, coached, and led teams up to 12 across 4 companies). PhD in Environmental Engineering from Columbia University.
 
 New York, NY | [LinkedIn](https://www.linkedin.com/in/shashwat-vajpeyi/)
 
